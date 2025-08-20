@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "185814186016",
+    "project_id": "obzervaapp-bb29b",
+    "storage_bucket": "obzervaapp-bb29b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:185814186016:android:b8eae4edced545b5fde445",
+        "android_client_info": {
+          "package_name": "com.example.frontend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC934E4uKCsHGoPhRCxZm6trMiw8a6wMRU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
